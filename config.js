@@ -12,7 +12,7 @@ module.exports = {
 
   // ---------- COUNTDOWN ----------
   // Format: "YEAR-MONTH-DAYTHOUR:MINUTE:SECOND" (24-hour clock)
-  countdownTarget: "2028-01-01T00:00:00",
+  countdownTarget: "2027-01-01T00:00:00",
   timeZone: "Africa/Cairo",
 
   // ---------- PASSWORD ----------
