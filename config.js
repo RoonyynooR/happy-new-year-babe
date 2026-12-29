@@ -7,12 +7,12 @@
 
 module.exports = {
 
-  // ---------- TITLE ----------
+  // ---------- TITLE ----------v
   title: "Happy New Year Babe ❤️",
 
   // ---------- COUNTDOWN ----------
   // Format: "YEAR-MONTH-DAYTHOUR:MINUTE:SECOND" (24-hour clock)
-  countdownTarget: "2026-01-01T00:00:00",
+  countdownTarget: "2028-01-01T00:00:00",
   timeZone: "Africa/Cairo",
 
   // ---------- PASSWORD ----------
