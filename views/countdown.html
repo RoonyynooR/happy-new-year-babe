@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#fbf8f1">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="{{BODY_CLASS}} page-countdown">
+  <div id="decor" aria-hidden="true"></div>
+  <main class="stage">
+    <div class="countdown" role="timer" aria-label="Countdown">
+      <div class="unit"><span class="num" id="d">–</span><span class="lbl">Days</span></div>
+      <div class="unit"><span class="num" id="h">–</span><span class="lbl">Hours</span></div>
+      <div class="unit"><span class="num" id="m">–</span><span class="lbl">Minutes</span></div>
+      <div class="unit"><span class="num" id="s">–</span><span class="lbl">Seconds</span></div>
+    </div>
+    <div class="tree" aria-hidden="true"></div>
+  </main>
+  <script src="/js/decor.js"></script>
+  <script src="/js/countdown.js"></script>
+</body>
+</html>

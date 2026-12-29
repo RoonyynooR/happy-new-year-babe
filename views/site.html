@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#fbf8f1">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="{{BODY_CLASS}} page-site" data-authed="{{AUTHED}}">
+  <div id="decor" aria-hidden="true"></div>
+
+  <main class="stage" id="lock">
+    <div class="tree small" aria-hidden="true"></div>
+    <h1 class="script">{{TITLE}}</h1>
+    <form id="form" autocomplete="off" novalidate>
+      <label class="sr" for="password">Password</label>
+      <input id="password" type="password" placeholder="Our secret word" maxlength="200"
+             autocapitalize="off" autocorrect="off" spellcheck="false" required>
+      <label class="remember" {{REMEMBER}}><input type="checkbox" id="remember"> Remember me on this phone</label>
+      <button type="submit" class="btn">Unlock ❤️</button>
+      <p id="error" role="alert"></p>
+    </form>
+  </main>
+
+  <main id="site" hidden>
+    <header class="hero">
+      <div class="tree" aria-hidden="true"></div>
+      <h1 class="script">{{TITLE}}</h1>
+      <div class="divider" aria-hidden="true">❦</div>
+    </header>
+
+    <section class="reveal" id="photos-section">
+      <h2 class="script">Our Memories</h2>
+      <figure class="frame">
+        <div class="slides" id="slides"></div>
+        <figcaption id="caption"></figcaption>
+      </figure>
+      <div class="controls">
+        <button class="round" id="prev" aria-label="Previous photo">‹</button>
+        <button class="round" id="toggle" aria-label="Pause slideshow"></button>
+        <button class="round" id="next" aria-label="Next photo">›</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <section class="reveal" id="videos-section">
+      <h2 class="script">Little Moments</h2>
+      <div id="videos"></div>
+    </section>
+
+    <section class="reveal" id="letter-section">
+      <h2 class="script">A Letter For You</h2>
+      <button class="envelope" id="envelope" aria-label="Open the letter" aria-expanded="false">
+        <span class="flap"></span><span class="seal">♥</span><span class="hint">Tap to open</span>
+      </button>
+      <article class="letter" id="letter" hidden>
+        <span class="heart" aria-hidden="true">♡</span>
+        <div id="letter-text" dir="auto"></div>
+        <div id="signature" dir="auto"></div>
+        <span class="heart end" aria-hidden="true">♥</span>
+      </article>
+    </section>
+
+    <footer>♡</footer>
+  </main>
+
+  <div class="music" id="music" hidden>
+    <button class="btn" id="music-start" hidden>♪ Start our music</button>
+    <div class="panel" id="panel" hidden>
+      <button class="round" id="music-play" aria-label="Play or pause music"></button>
+      <button class="round" id="music-mute" aria-label="Mute"></button>
+      <input type="range" id="music-volume" min="0" max="100" step="1" aria-label="Music volume">
+    </div>
+    <button class="round fab" id="music-fab" aria-label="Music controls" aria-expanded="false">
+      <span class="bars"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+
+  <script src="/js/decor.js"></script>
+  <script src="/js/site.js"></script>
+</body>
+</html>
